@@ -1,0 +1,19 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.uragiri.keys.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "SkinMixin",
+    "NameMixin",
+    "ArmorHideMixin",
+    "HeldHideMixin",
+    "HeadHideMixin",
+    "ElytraHideMixin",
+    "HideSuperMixin",
+    "OutlineMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}
